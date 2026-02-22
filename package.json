@@ -28,7 +28,7 @@
   "dependencies": {
     "axios": "^0.20.0",
     "cheerio": "^1.0.0-rc.3",
-    "puppeteer": "^5.2.1"
+    "puppeteer": "^24.37.5"
   },
   "bin": {
     "b3-get-listed-companies": "utils.js"
